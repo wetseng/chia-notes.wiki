@@ -19,4 +19,4 @@ screen -r [session]
 plotman plot
 ```
 
-## 5. Exit the session, hit 'Ctrl + A + D'
+## 5. Exit the session, hit 'Ctrl + A` then `Ctrl + D`
