@@ -16,5 +16,5 @@ sudo apt-get upgrade -y
 
 ## 2. Update timezone
 ```shell
-sudo timedatectl set-timezone America/Los_angeles
+sudo timedatectl set-timezone America/Los_Angeles
 ```
