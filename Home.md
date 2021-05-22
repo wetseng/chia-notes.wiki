@@ -18,3 +18,25 @@ sudo apt-get upgrade -y
 ```shell
 sudo timedatectl set-timezone America/Los_Angeles
 ```
+
+## 3. Set static IP 
+```shell
+sudo nano /etc/cloud/cloud.cfg.d/subiquity-disable-cloudinit-networking.cfg
+
+# make sure the configuration file contains the following line.
+# network: {config: disabled}
+
+sudo nano /etc/netplan/00-installer-config.yaml
+
+# change dcp4: yes -> no
+#      addresses: [192.168.1.90/24]
+#      gateway4: 192.168.1.1
+#      nameservers:
+#        addresses: [8.8.8.8,8.8.4.4]
+
+sudo netplan apply
+
+# verifying
+
+ip a
+```
