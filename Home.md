@@ -33,7 +33,9 @@ sudo nano /etc/cloud/cloud.cfg.d/subiquity-disable-cloudinit-networking.cfg
 
 # make sure the configuration file contains the following line.
 # network: {config: disabled}
-
+```
+![](https://github.com/wetseng/chia-notes/blob/main/img/0%20-%20cloud.cfg.PNG)
+```shell
 sudo nano /etc/netplan/00-installer-config.yaml
 
 # change dcp4: yes -> no
@@ -48,3 +50,4 @@ sudo netplan apply
 
 ip a
 ```
+![](https://github.com/wetseng/chia-notes/blob/main/img/0%20-%20installer-config.ymal.PNG)
