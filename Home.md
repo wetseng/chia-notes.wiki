@@ -15,6 +15,14 @@ sudo apt-get upgrade -y
 ```
 
 ## 2. Update timezone
+
+Check current timezone setting
+```shell
+timedatectl
+```
+![check timezone](https://github.com/wetseng/chia-notes/blob/main/img/0%20-%20check%20time%20zone.PNG)
+
+
 ```shell
 sudo timedatectl set-timezone America/Los_Angeles
 ```
