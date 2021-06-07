@@ -45,10 +45,11 @@ sudo nano /etc/netplan/00-installer-config.yaml
 #      gateway4: 192.168.1.1
 #      nameservers:
 #        addresses: [8.8.8.8,8.8.4.4]
+```
 ```shell
 sudo netplan apply
 ```
-# verifying
+verifying
 ```shell
 ip a
 ```
